@@ -1,0 +1,7 @@
+streamlit
+sqlparse
+matplotlib
+pandas
+networkx
+pyvis
+scipy
